@@ -2,17 +2,17 @@
   "inventory": [
     {
       "MaterialTitle": {
-        "Name": "MyLab Application - V2.1",
-        "PN": "MYLAB2025_V2",
+        "Name": "MyLab Application - V4.1",
+        "PN": "MYLAB2025_V3",
         "MF": "MYLAB APPLICATIONS"
       },
       "MID": "MID20250",
       "MD": "Developed by Gokulakrishnan K, Current State: Production Release",
       "MT": "Project File",
       "MQNT": 100,
-      "MCost": 0.0,
       "MQATG": "",
       "ML": "",
+      "MCost": 0,
       "MDS": "",
       "MAF1": "https://docs.google.com/viewerng/viewer?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmylab2025%2FMID20251%2Fmain%2FSource.zip",
       "MAF2": "",
